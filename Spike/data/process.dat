@@ -1,0 +1,2 @@
+# Spike OS Process State
+# Runtime process/PCB state is maintained by process.c.

@@ -1,0 +1,4 @@
+# Spike OS Filesystem State
+# Runtime filesystem state is maintained by filesystem.c.
+# The root directory is always present.
+DIR /

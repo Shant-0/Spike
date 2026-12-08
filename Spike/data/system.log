@@ -1,0 +1,564 @@
+# Spike OS System Log
+# Runtime events are appended by logger.c
+# Format: [YYYY-MM-DD HH:MM:SS] [LEVEL] message
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 21:02:53] [INFO] Spike simulator starting.
+[2026-08-08 21:02:53] [INFO] Spike v0.1.0 booting...
+[2026-08-08 21:02:53] [INFO] Simulated disk initialized.
+[2026-08-08 21:02:53] [INFO] Filesystem initialized.
+[2026-08-08 21:02:53] [INFO] Simulated memory initialized.
+[2026-08-08 21:02:53] [INFO] Process table initialized.
+[2026-08-08 21:02:53] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 21:02:53] [INFO] IPC manager initialized.
+[2026-08-08 21:02:53] [INFO] Synchronization manager initialized.
+[2026-08-08 21:02:53] [INFO] Deadlock manager initialized.
+[2026-08-08 21:02:53] [INFO] Scheduler started.
+[2026-08-08 21:02:53] [INFO] Scheduler thread started.
+[2026-08-08 21:02:53] [INFO] Spike boot complete.
+[2026-08-08 21:02:53] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 21:02:53] [INFO] Interactive shell started.
+[2026-08-08 21:04:31] [INFO] Directory created: 'test'.
+[2026-08-08 21:04:45] [INFO] Changed directory to 'test'.
+[2026-08-08 21:05:12] [INFO] File created: 'hello.txt'.
+[2026-08-08 21:05:39] [INFO] Wrote 5 bytes to 'hello.txt'.
+[2026-08-08 21:06:07] [INFO] Changed directory to '..'.
+[2026-08-08 21:06:24] [INFO] Process created: PID=1 name='testproc' priority=5 burst=10.
+[2026-08-08 21:06:24] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-08 21:06:25] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-08 21:06:25] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-08 21:06:51] [INFO] Scheduler algorithm changed to FCFS.
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 21:09:34] [INFO] Spike simulator starting.
+[2026-08-08 21:09:34] [INFO] Spike v0.1.0 booting...
+[2026-08-08 21:09:34] [INFO] Simulated disk initialized.
+[2026-08-08 21:09:34] [INFO] Filesystem initialized.
+[2026-08-08 21:09:34] [INFO] Simulated memory initialized.
+[2026-08-08 21:09:34] [INFO] Process table initialized.
+[2026-08-08 21:09:34] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 21:09:34] [INFO] IPC manager initialized.
+[2026-08-08 21:09:34] [INFO] Synchronization manager initialized.
+[2026-08-08 21:09:34] [INFO] Deadlock manager initialized.
+[2026-08-08 21:09:34] [INFO] Scheduler started.
+[2026-08-08 21:09:34] [INFO] Spike boot complete.
+[2026-08-08 21:09:34] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 21:09:34] [INFO] Scheduler thread started.
+[2026-08-08 21:09:34] [INFO] Interactive shell started.
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 21:13:31] [INFO] Spike simulator starting.
+[2026-08-08 21:13:31] [INFO] Spike v0.1.0 booting...
+[2026-08-08 21:13:31] [INFO] Simulated disk initialized.
+[2026-08-08 21:13:31] [INFO] Filesystem initialized.
+[2026-08-08 21:13:31] [INFO] Simulated memory initialized.
+[2026-08-08 21:13:31] [INFO] Process table initialized.
+[2026-08-08 21:13:31] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 21:13:31] [INFO] IPC manager initialized.
+[2026-08-08 21:13:31] [INFO] Synchronization manager initialized.
+[2026-08-08 21:13:31] [INFO] Deadlock manager initialized.
+[2026-08-08 21:13:31] [INFO] Scheduler started.
+[2026-08-08 21:13:31] [INFO] Scheduler thread started.
+[2026-08-08 21:13:31] [INFO] Spike boot complete.
+[2026-08-08 21:13:31] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 21:13:31] [INFO] Interactive shell started.
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 15:19:49] [INFO] Spike simulator starting.
+[2026-08-08 15:19:49] [INFO] Spike v0.1.0 booting...
+[2026-08-08 15:19:49] [INFO] Simulated disk initialized.
+[2026-08-08 15:19:49] [INFO] Filesystem initialized.
+[2026-08-08 15:19:49] [INFO] Simulated memory initialized.
+[2026-08-08 15:19:49] [INFO] Process table initialized.
+[2026-08-08 15:19:49] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 15:19:49] [INFO] IPC manager initialized.
+[2026-08-08 15:19:49] [INFO] Synchronization manager initialized.
+[2026-08-08 15:19:49] [INFO] Deadlock manager initialized.
+[2026-08-08 15:19:49] [INFO] Scheduler started.
+[2026-08-08 15:19:49] [INFO] Spike boot complete.
+[2026-08-08 15:19:49] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 15:19:49] [INFO] Interactive shell started.
+[2026-08-08 15:19:49] [INFO] Scheduler thread started.
+[2026-08-08 15:19:49] [INFO] Shell exit command received.
+[2026-08-08 15:19:49] [INFO] Interactive shell stopped.
+[2026-08-08 15:19:49] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-08 15:19:49] [INFO] Spike shutting down...
+[2026-08-08 15:19:49] [INFO] Scheduler thread stopped.
+[2026-08-08 15:19:49] [INFO] Scheduler stopped.
+[2026-08-08 15:19:49] [INFO] Scheduler shutting down.
+[2026-08-08 15:19:49] [INFO] Deadlock manager shutting down.
+[2026-08-08 15:19:49] [INFO] IPC manager shutting down.
+[2026-08-08 15:19:49] [INFO] Process table shut down.
+[2026-08-08 15:19:49] [INFO] Simulated memory manager shutting down.
+[2026-08-08 15:19:49] [INFO] Filesystem shutting down.
+[2026-08-08 15:19:49] [INFO] Simulated disk shutting down.
+[2026-08-08 15:19:49] [INFO] Spike shutdown complete.
+[2026-08-08 15:19:49] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 15:20:03] [INFO] Spike simulator starting.
+[2026-08-08 15:20:03] [INFO] Spike v0.1.0 booting...
+[2026-08-08 15:20:03] [INFO] Simulated disk initialized.
+[2026-08-08 15:20:03] [INFO] Filesystem initialized.
+[2026-08-08 15:20:03] [INFO] Simulated memory initialized.
+[2026-08-08 15:20:03] [INFO] Process table initialized.
+[2026-08-08 15:20:03] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 15:20:03] [INFO] IPC manager initialized.
+[2026-08-08 15:20:03] [INFO] Synchronization manager initialized.
+[2026-08-08 15:20:03] [INFO] Deadlock manager initialized.
+[2026-08-08 15:20:03] [INFO] Scheduler started.
+[2026-08-08 15:20:03] [INFO] Spike boot complete.
+[2026-08-08 15:20:03] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 15:20:03] [INFO] Interactive shell started.
+[2026-08-08 15:20:03] [INFO] Scheduler thread started.
+[2026-08-08 15:20:03] [INFO] System memory allocated: address=0 size=1024.
+[2026-08-08 15:20:03] [INFO] System memory freed: address=0 size=1024.
+[2026-08-08 15:20:03] [INFO] Directory created: 'test'.
+[2026-08-08 15:20:03] [INFO] File created: 'test.txt'.
+[2026-08-08 15:20:03] [INFO] Wrote 5 bytes to 'test.txt'.
+[2026-08-08 15:20:03] [INFO] Process created: PID=1 name='testproc' priority=5 burst=3.
+[2026-08-08 15:20:03] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-08 15:20:03] [INFO] IPC message queue created.
+[2026-08-08 15:20:03] [INFO] Mutex created.
+[2026-08-08 15:20:03] [INFO] Semaphore created.
+[2026-08-08 15:20:03] [INFO] Shell exit command received.
+[2026-08-08 15:20:03] [INFO] Interactive shell stopped.
+[2026-08-08 15:20:03] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-08 15:20:03] [INFO] Spike shutting down...
+[2026-08-08 15:20:03] [INFO] Scheduler thread stopped.
+[2026-08-08 15:20:03] [INFO] Scheduler stopped.
+[2026-08-08 15:20:03] [INFO] Scheduler shutting down.
+[2026-08-08 15:20:03] [INFO] Deadlock manager shutting down.
+[2026-08-08 15:20:03] [INFO] IPC manager shutting down.
+[2026-08-08 15:20:03] [INFO] Process table shut down.
+[2026-08-08 15:20:03] [INFO] Simulated memory manager shutting down.
+[2026-08-08 15:20:03] [INFO] Filesystem shutting down.
+[2026-08-08 15:20:03] [INFO] Simulated disk shutting down.
+[2026-08-08 15:20:03] [INFO] Spike shutdown complete.
+[2026-08-08 15:20:03] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 21:39:47] [INFO] Spike simulator starting.
+[2026-08-08 21:39:47] [INFO] Spike v0.1.0 booting...
+[2026-08-08 21:39:47] [INFO] Simulated disk initialized.
+[2026-08-08 21:39:47] [INFO] Filesystem initialized.
+[2026-08-08 21:39:47] [INFO] Simulated memory initialized.
+[2026-08-08 21:39:47] [INFO] Process table initialized.
+[2026-08-08 21:39:47] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 21:39:47] [INFO] IPC manager initialized.
+[2026-08-08 21:39:47] [INFO] Synchronization manager initialized.
+[2026-08-08 21:39:47] [INFO] Deadlock manager initialized.
+[2026-08-08 21:39:47] [INFO] Scheduler started.
+[2026-08-08 21:39:47] [INFO] Scheduler thread started.
+[2026-08-08 21:39:47] [INFO] Spike boot complete.
+[2026-08-08 21:39:47] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 21:39:47] [INFO] Interactive shell started.
+[2026-08-08 21:41:42] [INFO] Process created: PID=1 name='testproc' priority=5 burst=10.
+[2026-08-08 21:41:42] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-08 21:41:43] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-08 21:41:43] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-08 21:42:14] [INFO] Scheduler algorithm changed to FCFS.
+[2026-08-08 21:42:33] [INFO] Scheduler algorithm changed to ROUND ROBIN.
+[2026-08-08 21:43:07] [INFO] Shell exit command received.
+[2026-08-08 21:43:07] [INFO] Interactive shell stopped.
+[2026-08-08 21:43:07] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-08 21:43:07] [INFO] Spike shutting down...
+[2026-08-08 21:43:07] [INFO] Scheduler thread stopped.
+[2026-08-08 21:43:07] [INFO] Scheduler stopped.
+[2026-08-08 21:43:07] [INFO] Scheduler shutting down.
+[2026-08-08 21:43:07] [INFO] Deadlock manager shutting down.
+[2026-08-08 21:43:07] [INFO] IPC manager shutting down.
+[2026-08-08 21:43:07] [INFO] Process table shut down.
+[2026-08-08 21:43:07] [INFO] Simulated memory manager shutting down.
+[2026-08-08 21:43:07] [INFO] Filesystem shutting down.
+[2026-08-08 21:43:07] [INFO] Simulated disk shutting down.
+[2026-08-08 21:43:07] [INFO] Spike shutdown complete.
+[2026-08-08 21:43:07] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 22:12:01] [INFO] Spike simulator starting.
+[2026-08-08 22:12:01] [INFO] Spike v0.1.0 booting...
+[2026-08-08 22:12:01] [INFO] Simulated disk initialized.
+[2026-08-08 22:12:01] [INFO] Filesystem initialized.
+[2026-08-08 22:12:01] [INFO] Simulated memory initialized.
+[2026-08-08 22:12:01] [INFO] Process table initialized.
+[2026-08-08 22:12:01] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 22:12:01] [INFO] IPC manager initialized.
+[2026-08-08 22:12:01] [INFO] Synchronization manager initialized.
+[2026-08-08 22:12:01] [INFO] Deadlock manager initialized.
+[2026-08-08 22:12:01] [INFO] Scheduler started.
+[2026-08-08 22:12:01] [INFO] Spike boot complete.
+[2026-08-08 22:12:01] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 22:12:01] [INFO] Interactive shell started.
+[2026-08-08 22:12:01] [INFO] Scheduler thread started.
+[2026-08-08 22:12:18] [INFO] Shell exit command received.
+[2026-08-08 22:12:18] [INFO] Interactive shell stopped.
+[2026-08-08 22:12:18] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-08 22:12:18] [INFO] Spike shutting down...
+[2026-08-08 22:12:18] [INFO] Scheduler thread stopped.
+[2026-08-08 22:12:18] [INFO] Scheduler stopped.
+[2026-08-08 22:12:18] [INFO] Scheduler shutting down.
+[2026-08-08 22:12:18] [INFO] Deadlock manager shutting down.
+[2026-08-08 22:12:18] [INFO] IPC manager shutting down.
+[2026-08-08 22:12:18] [INFO] Process table shut down.
+[2026-08-08 22:12:18] [INFO] Simulated memory manager shutting down.
+[2026-08-08 22:12:18] [INFO] Filesystem shutting down.
+[2026-08-08 22:12:18] [INFO] Simulated disk shutting down.
+[2026-08-08 22:12:18] [INFO] Spike shutdown complete.
+[2026-08-08 22:12:18] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-08 23:38:25] [INFO] Spike simulator starting.
+[2026-08-08 23:38:25] [INFO] Spike v0.1.0 booting...
+[2026-08-08 23:38:25] [INFO] Simulated disk initialized.
+[2026-08-08 23:38:25] [INFO] Filesystem initialized.
+[2026-08-08 23:38:25] [INFO] Simulated memory initialized.
+[2026-08-08 23:38:25] [INFO] Process table initialized.
+[2026-08-08 23:38:25] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-08 23:38:25] [INFO] IPC manager initialized.
+[2026-08-08 23:38:25] [INFO] Synchronization manager initialized.
+[2026-08-08 23:38:25] [INFO] Deadlock manager initialized.
+[2026-08-08 23:38:25] [INFO] Scheduler started.
+[2026-08-08 23:38:25] [INFO] Spike boot complete.
+[2026-08-08 23:38:25] [INFO] Kernel boot successful. Starting shell.
+[2026-08-08 23:38:25] [INFO] Scheduler thread started.
+[2026-08-08 23:38:25] [INFO] Interactive shell started.
+[2026-08-08 23:42:56] [INFO] Mutex created.
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-09 10:07:47] [INFO] Spike simulator starting.
+[2026-08-09 10:07:47] [INFO] Spike v0.1.0 booting...
+[2026-08-09 10:07:47] [INFO] Simulated disk initialized.
+[2026-08-09 10:07:47] [INFO] Filesystem initialized.
+[2026-08-09 10:07:47] [INFO] Simulated memory initialized.
+[2026-08-09 10:07:47] [INFO] Process table initialized.
+[2026-08-09 10:07:47] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-09 10:07:47] [INFO] IPC manager initialized.
+[2026-08-09 10:07:47] [INFO] Synchronization manager initialized.
+[2026-08-09 10:07:47] [INFO] Deadlock manager initialized.
+[2026-08-09 10:07:47] [INFO] Scheduler started.
+[2026-08-09 10:07:47] [INFO] Scheduler thread started.
+[2026-08-09 10:07:47] [INFO] Spike boot complete.
+[2026-08-09 10:07:47] [INFO] Kernel boot successful. Starting shell.
+[2026-08-09 10:07:47] [INFO] Interactive shell started.
+[2026-08-09 10:09:13] [INFO] Directory created: 'tuhin'.
+[2026-08-09 10:09:35] [INFO] Directory created: 'sayeed'.
+[2026-08-09 10:09:49] [INFO] Changed directory to 'tuhin'.
+[2026-08-09 10:12:09] [INFO] File created: 'boltu.txt'.
+[2026-08-09 10:13:42] [INFO] Wrote 5 bytes to 'boltu.txt'.
+[2026-08-09 10:16:07] [INFO] Scheduler algorithm changed to FCFS.
+[2026-08-09 10:20:05] [INFO] Process created: PID=1 name='process1' priority=3 burst=10.
+[2026-08-09 10:20:05] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-09 10:20:06] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-09 10:20:06] [INFO] Scheduler: PID=1 completed execution.
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-09 11:22:35] [INFO] Spike simulator starting.
+[2026-08-09 11:22:35] [INFO] Spike v0.1.0 booting...
+[2026-08-09 11:22:35] [INFO] Simulated disk initialized.
+[2026-08-09 11:22:35] [INFO] Filesystem initialized.
+[2026-08-09 11:22:35] [INFO] Simulated memory initialized.
+[2026-08-09 11:22:35] [INFO] Process table initialized.
+[2026-08-09 11:22:35] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-09 11:22:35] [INFO] IPC manager initialized.
+[2026-08-09 11:22:35] [INFO] Synchronization manager initialized.
+[2026-08-09 11:22:35] [INFO] Deadlock manager initialized.
+[2026-08-09 11:22:35] [INFO] Scheduler started.
+[2026-08-09 11:22:35] [INFO] Scheduler thread started.
+[2026-08-09 11:22:35] [INFO] Spike boot complete.
+[2026-08-09 11:22:35] [INFO] Kernel boot successful. Starting shell.
+[2026-08-09 11:22:35] [INFO] Interactive shell started.
+[2026-08-09 11:23:26] [INFO] Directory created: 'janina'.
+[2026-08-09 11:23:45] [INFO] Changed directory to 'janina'.
+[2026-08-09 11:24:11] [INFO] File created: 'kemneki.txt'.
+[2026-08-09 11:24:41] [INFO] Wrote 14 bytes to 'kemneki.txt'.
+[2026-08-09 11:28:42] [INFO] Shell exit command received.
+[2026-08-09 11:28:42] [INFO] Interactive shell stopped.
+[2026-08-09 11:28:42] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-09 11:28:42] [INFO] Spike shutting down...
+[2026-08-09 11:28:42] [INFO] Scheduler thread stopped.
+[2026-08-09 11:28:42] [INFO] Scheduler stopped.
+[2026-08-09 11:28:42] [INFO] Scheduler shutting down.
+[2026-08-09 11:28:42] [INFO] Deadlock manager shutting down.
+[2026-08-09 11:28:42] [INFO] IPC manager shutting down.
+[2026-08-09 11:28:42] [INFO] Process table shut down.
+[2026-08-09 11:28:42] [INFO] Simulated memory manager shutting down.
+[2026-08-09 11:28:42] [INFO] Filesystem shutting down.
+[2026-08-09 11:28:42] [INFO] Simulated disk shutting down.
+[2026-08-09 11:28:42] [INFO] Spike shutdown complete.
+[2026-08-09 11:28:42] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-09 11:57:03] [INFO] Spike simulator starting.
+[2026-08-09 11:57:03] [INFO] Spike v0.1.0 booting...
+[2026-08-09 11:57:03] [INFO] Simulated disk initialized.
+[2026-08-09 11:57:03] [INFO] Filesystem initialized.
+[2026-08-09 11:57:03] [INFO] Simulated memory initialized.
+[2026-08-09 11:57:03] [INFO] Process table initialized.
+[2026-08-09 11:57:03] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-09 11:57:03] [INFO] IPC manager initialized.
+[2026-08-09 11:57:03] [INFO] Synchronization manager initialized.
+[2026-08-09 11:57:03] [INFO] Deadlock manager initialized.
+[2026-08-09 11:57:03] [INFO] Scheduler started.
+[2026-08-09 11:57:03] [INFO] Spike boot complete.
+[2026-08-09 11:57:03] [INFO] Kernel boot successful. Starting shell.
+[2026-08-09 11:57:03] [INFO] Scheduler thread started.
+[2026-08-09 11:57:03] [INFO] Interactive shell started.
+[2026-08-09 11:58:00] [INFO] Directory created: 'nutmeg'.
+[2026-08-09 11:58:05] [INFO] Changed directory to 'nutmeg'.
+[2026-08-09 11:58:16] [INFO] File created: 'blocked.txt'.
+[2026-08-09 11:58:41] [INFO] Wrote 28 bytes to 'blocked.txt'.
+[2026-08-09 12:01:26] [INFO] File removed: 'blocked.txt'.
+[2026-08-09 12:02:09] [INFO] Process created: PID=1 name='alga' priority=10 burst=3.
+[2026-08-09 12:02:09] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-09 12:02:09] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-09 12:02:09] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-09 12:02:38] [INFO] Shell exit command received.
+[2026-08-09 12:02:38] [INFO] Interactive shell stopped.
+[2026-08-09 12:02:38] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-09 12:02:38] [INFO] Spike shutting down...
+[2026-08-09 12:02:38] [INFO] Scheduler thread stopped.
+[2026-08-09 12:02:38] [INFO] Scheduler stopped.
+[2026-08-09 12:02:38] [INFO] Scheduler shutting down.
+[2026-08-09 12:02:38] [INFO] Deadlock manager shutting down.
+[2026-08-09 12:02:38] [INFO] IPC manager shutting down.
+[2026-08-09 12:02:38] [INFO] Process table shut down.
+[2026-08-09 12:02:38] [INFO] Simulated memory manager shutting down.
+[2026-08-09 12:02:38] [INFO] Filesystem shutting down.
+[2026-08-09 12:02:38] [INFO] Simulated disk shutting down.
+[2026-08-09 12:02:38] [INFO] Spike shutdown complete.
+[2026-08-09 12:02:38] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-17 18:39:25] [INFO] Spike simulator starting.
+[2026-08-17 18:39:25] [INFO] Spike v0.1.0 booting...
+[2026-08-17 18:39:25] [INFO] Simulated disk initialized.
+[2026-08-17 18:39:25] [INFO] Filesystem initialized.
+[2026-08-17 18:39:25] [INFO] Simulated memory initialized.
+[2026-08-17 18:39:25] [INFO] Process table initialized.
+[2026-08-17 18:39:25] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-17 18:39:25] [INFO] IPC manager initialized.
+[2026-08-17 18:39:25] [INFO] Synchronization manager initialized.
+[2026-08-17 18:39:25] [INFO] Deadlock manager initialized.
+[2026-08-17 18:39:25] [INFO] Scheduler started.
+[2026-08-17 18:39:25] [INFO] Scheduler thread started.
+[2026-08-17 18:39:25] [INFO] Spike boot complete.
+[2026-08-17 18:39:25] [INFO] Kernel boot successful. Starting shell.
+[2026-08-17 18:39:25] [INFO] Interactive shell started.
+[2026-08-17 18:40:11] [INFO] Directory created: 'abla'.
+[2026-08-17 18:40:18] [INFO] Changed directory to 'abla'.
+[2026-08-17 18:40:29] [INFO] File created: 'babla.txt'.
+[2026-08-17 18:41:48] [INFO] Wrote 18 bytes to 'babla.txt'.
+[2026-08-17 18:43:07] [INFO] Process created: PID=1 name='p1' priority=5 burst=10.
+[2026-08-17 18:43:07] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-17 18:43:08] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-17 18:43:08] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-17 18:43:41] [INFO] Shell exit command received.
+[2026-08-17 18:43:41] [INFO] Interactive shell stopped.
+[2026-08-17 18:43:41] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-17 18:43:41] [INFO] Spike shutting down...
+[2026-08-17 18:43:41] [INFO] Scheduler thread stopped.
+[2026-08-17 18:43:41] [INFO] Scheduler stopped.
+[2026-08-17 18:43:41] [INFO] Scheduler shutting down.
+[2026-08-17 18:43:41] [INFO] Deadlock manager shutting down.
+[2026-08-17 18:43:41] [INFO] IPC manager shutting down.
+[2026-08-17 18:43:41] [INFO] Process table shut down.
+[2026-08-17 18:43:41] [INFO] Simulated memory manager shutting down.
+[2026-08-17 18:43:41] [INFO] Filesystem shutting down.
+[2026-08-17 18:43:41] [INFO] Simulated disk shutting down.
+[2026-08-17 18:43:41] [INFO] Spike shutdown complete.
+[2026-08-17 18:43:41] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-17 18:43:47] [INFO] Spike simulator starting.
+[2026-08-17 18:43:47] [INFO] Spike v0.1.0 booting...
+[2026-08-17 18:43:47] [INFO] Simulated disk initialized.
+[2026-08-17 18:43:47] [INFO] Filesystem initialized.
+[2026-08-17 18:43:47] [INFO] Simulated memory initialized.
+[2026-08-17 18:43:47] [INFO] Process table initialized.
+[2026-08-17 18:43:47] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-17 18:43:47] [INFO] IPC manager initialized.
+[2026-08-17 18:43:47] [INFO] Synchronization manager initialized.
+[2026-08-17 18:43:47] [INFO] Deadlock manager initialized.
+[2026-08-17 18:43:47] [INFO] Scheduler started.
+[2026-08-17 18:43:47] [INFO] Scheduler thread started.
+[2026-08-17 18:43:47] [INFO] Spike boot complete.
+[2026-08-17 18:43:47] [INFO] Kernel boot successful. Starting shell.
+[2026-08-17 18:43:47] [INFO] Interactive shell started.
+[2026-08-17 19:23:19] [INFO] Shell exit command received.
+[2026-08-17 19:23:19] [INFO] Interactive shell stopped.
+[2026-08-17 19:23:19] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-17 19:23:19] [INFO] Spike shutting down...
+[2026-08-17 19:23:19] [INFO] Scheduler thread stopped.
+[2026-08-17 19:23:19] [INFO] Scheduler stopped.
+[2026-08-17 19:23:19] [INFO] Scheduler shutting down.
+[2026-08-17 19:23:19] [INFO] Deadlock manager shutting down.
+[2026-08-17 19:23:19] [INFO] IPC manager shutting down.
+[2026-08-17 19:23:19] [INFO] Process table shut down.
+[2026-08-17 19:23:19] [INFO] Simulated memory manager shutting down.
+[2026-08-17 19:23:19] [INFO] Filesystem shutting down.
+[2026-08-17 19:23:19] [INFO] Simulated disk shutting down.
+[2026-08-17 19:23:19] [INFO] Spike shutdown complete.
+[2026-08-17 19:23:19] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-18 15:25:25] [INFO] Spike simulator starting.
+[2026-08-18 15:25:25] [INFO] Spike v0.1.0 booting...
+[2026-08-18 15:25:25] [INFO] Simulated disk initialized.
+[2026-08-18 15:25:25] [INFO] Filesystem initialized.
+[2026-08-18 15:25:25] [INFO] Simulated memory initialized.
+[2026-08-18 15:25:25] [INFO] Process table initialized.
+[2026-08-18 15:25:25] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-18 15:25:25] [INFO] IPC manager initialized.
+[2026-08-18 15:25:25] [INFO] Synchronization manager initialized.
+[2026-08-18 15:25:25] [INFO] Deadlock manager initialized.
+[2026-08-18 15:25:25] [INFO] Scheduler started.
+[2026-08-18 15:25:25] [INFO] Scheduler thread started.
+[2026-08-18 15:25:25] [INFO] Spike boot complete.
+[2026-08-18 15:25:25] [INFO] Kernel boot successful. Starting shell.
+[2026-08-18 15:25:25] [INFO] Interactive shell started.
+[2026-08-18 15:26:59] [INFO] Directory created: 'saeed'.
+[2026-08-18 15:27:04] [INFO] Changed directory to 'saeed'.
+[2026-08-18 15:27:14] [INFO] File created: 'ovi.txt'.
+[2026-08-18 15:27:36] [INFO] Wrote 15 bytes to 'ovi.txt'.
+[2026-08-18 15:28:19] [INFO] File removed: 'ovi.txt'.
+[2026-08-18 15:31:20] [INFO] File created: 'saeed.c'.
+[2026-08-18 15:32:57] [INFO] Wrote 66 bytes to 'saeed.c'.
+[2026-08-18 15:34:06] [INFO] Process created: PID=1 name='p1' priority=10 burst=6.
+[2026-08-18 15:34:06] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-18 15:34:06] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-18 15:34:06] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-18 17:05:42] [INFO] Shell exit command received.
+[2026-08-18 17:05:42] [INFO] Interactive shell stopped.
+[2026-08-18 17:05:42] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-18 17:05:42] [INFO] Spike shutting down...
+[2026-08-18 17:05:42] [INFO] Scheduler thread stopped.
+[2026-08-18 17:05:42] [INFO] Scheduler stopped.
+[2026-08-18 17:05:42] [INFO] Scheduler shutting down.
+[2026-08-18 17:05:42] [INFO] Deadlock manager shutting down.
+[2026-08-18 17:05:42] [INFO] IPC manager shutting down.
+[2026-08-18 17:05:42] [INFO] Process table shut down.
+[2026-08-18 17:05:42] [INFO] Simulated memory manager shutting down.
+[2026-08-18 17:05:42] [INFO] Filesystem shutting down.
+[2026-08-18 17:05:42] [INFO] Simulated disk shutting down.
+[2026-08-18 17:05:42] [INFO] Spike shutdown complete.
+[2026-08-18 17:05:42] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-18 17:05:49] [INFO] Spike simulator starting.
+[2026-08-18 17:05:49] [INFO] Spike v0.1.0 booting...
+[2026-08-18 17:05:49] [INFO] Simulated disk initialized.
+[2026-08-18 17:05:49] [INFO] Filesystem initialized.
+[2026-08-18 17:05:49] [INFO] Simulated memory initialized.
+[2026-08-18 17:05:49] [INFO] Process table initialized.
+[2026-08-18 17:05:49] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-18 17:05:49] [INFO] IPC manager initialized.
+[2026-08-18 17:05:49] [INFO] Synchronization manager initialized.
+[2026-08-18 17:05:49] [INFO] Deadlock manager initialized.
+[2026-08-18 17:05:49] [INFO] Scheduler started.
+[2026-08-18 17:05:49] [INFO] Scheduler thread started.
+[2026-08-18 17:05:49] [INFO] Spike boot complete.
+[2026-08-18 17:05:49] [INFO] Kernel boot successful. Starting shell.
+[2026-08-18 17:05:49] [INFO] Interactive shell started.
+[2026-08-18 17:07:14] [INFO] Directory created: 'ovi'.
+[2026-08-18 17:07:21] [INFO] Changed directory to 'ovi'.
+[2026-08-18 17:07:47] [INFO] File created: 'foyez.txt'.
+[2026-08-18 17:08:02] [INFO] Wrote 9 bytes to 'foyez.txt'.
+[2026-08-18 17:08:48] [INFO] File removed: 'foyez.txt'.
+[2026-08-18 17:09:04] [INFO] Process created: PID=1 name='ho' priority=5 burst=3.
+[2026-08-18 17:09:04] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-18 17:09:04] [INFO] PID=1 state changed: RUNNING -> TERMINATED.
+[2026-08-18 17:09:04] [INFO] Scheduler: PID=1 completed execution.
+[2026-08-18 17:10:23] [INFO] Shell exit command received.
+[2026-08-18 17:10:23] [INFO] Interactive shell stopped.
+[2026-08-18 17:10:23] [INFO] Shell terminated. Shutting down kernel.
+[2026-08-18 17:10:23] [INFO] Spike shutting down...
+[2026-08-18 17:10:23] [INFO] Scheduler thread stopped.
+[2026-08-18 17:10:23] [INFO] Scheduler stopped.
+[2026-08-18 17:10:23] [INFO] Scheduler shutting down.
+[2026-08-18 17:10:23] [INFO] Deadlock manager shutting down.
+[2026-08-18 17:10:23] [INFO] IPC manager shutting down.
+[2026-08-18 17:10:23] [INFO] Process table shut down.
+[2026-08-18 17:10:23] [INFO] Simulated memory manager shutting down.
+[2026-08-18 17:10:23] [INFO] Filesystem shutting down.
+[2026-08-18 17:10:23] [INFO] Simulated disk shutting down.
+[2026-08-18 17:10:23] [INFO] Spike shutdown complete.
+[2026-08-18 17:10:23] [INFO] Spike simulator shutdown complete.
+Spike logger stopped.
+------------------------------------------------------------
+
+------------------------------------------------------------
+Spike logger started.
+------------------------------------------------------------
+[2026-08-19 15:01:28] [INFO] Spike simulator starting.
+[2026-08-19 15:01:28] [INFO] Spike v0.1.0 booting...
+[2026-08-19 15:01:28] [INFO] Simulated disk initialized.
+[2026-08-19 15:01:28] [INFO] Filesystem initialized.
+[2026-08-19 15:01:28] [INFO] Simulated memory initialized.
+[2026-08-19 15:01:28] [INFO] Process table initialized.
+[2026-08-19 15:01:28] [INFO] Scheduler initialized. Algorithm=FCFS quantum=3.
+[2026-08-19 15:01:28] [INFO] IPC manager initialized.
+[2026-08-19 15:01:28] [INFO] Synchronization manager initialized.
+[2026-08-19 15:01:28] [INFO] Deadlock manager initialized.
+[2026-08-19 15:01:28] [INFO] Scheduler started.
+[2026-08-19 15:01:28] [INFO] Spike boot complete.
+[2026-08-19 15:01:28] [INFO] Kernel boot successful. Starting shell.
+[2026-08-19 15:01:28] [INFO] Scheduler thread started.
+[2026-08-19 15:01:28] [INFO] Interactive shell started.
+[2026-08-19 15:03:08] [INFO] Directory created: 'saeed'.
+[2026-08-19 15:03:13] [INFO] Directory created: 'tuhin'.
+[2026-08-19 15:03:16] [INFO] Directory created: 'abid'.
+[2026-08-19 15:04:36] [INFO] Process created: PID=1 name='P1' priority=4 burst=5.
+[2026-08-19 15:04:36] [INFO] Process created: PID=2 name='P2' priority=3 burst=6.
+[2026-08-19 15:04:36] [INFO] PID=1 state changed: READY -> RUNNING.
+[2026-08-19 15:04:36] [INFO] PID=2 state changed: READY -> RUNNING.
+[2026-08-19 15:04:37] [INFO] PID=2 state changed: RUNNING -> TERMINATED.
+[2026-08-19 15:04:37] [INFO] Scheduler: PID=2 completed execution.
