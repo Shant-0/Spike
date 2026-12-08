@@ -1,6 +1,6 @@
 # Spike OS Simulator
 
-Educational operating-system simulator written in C.
+Educational operating-system simulator written in C (For Mac).
 
 ## Features
 
